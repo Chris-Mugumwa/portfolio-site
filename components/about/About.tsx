@@ -33,8 +33,8 @@ const About = () => {
 					</h1>
 
 					<h5 className='about__text--description'>
-						Since beginning my journey as a designer and developer 2 years
-						ago, I&apos;ve worked on projects I&apos;m passionate about.
+						Since beginning my journey as a designer and developer in 2020,
+						I&apos;ve worked on projects I&apos;m passionate about.
 						I&apos;m quietly confident, naturally curious, and perpetually
 						working on improving my skills one project at a time.
 					</h5>

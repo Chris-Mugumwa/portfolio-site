@@ -13,8 +13,8 @@ const Home = () => {
 			<Head>
 				<title>Ngoni Mugumwa</title>
 				<meta
-					name='Ngonidzashe Mugumwa'
-					content='Junior Frontend Developer Portfolio'
+					name='description'
+					content='Portfolio of Ngoni Mugumwa, frontend web developer.'
 				/>
 				<link rel='icon' href='/Icon.svg' />
 			</Head>
