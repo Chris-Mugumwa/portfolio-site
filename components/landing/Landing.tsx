@@ -1,8 +1,6 @@
 import { Shapes } from '../shapes/Shapes'
 
 const Landing = () => {
-	const resume = '/public/Ngonidzashe-Mugumwa-CV.pdf'
-
 	return (
 		<>
 			<header className='landing'>
@@ -17,14 +15,6 @@ const Landing = () => {
 						<a className='landing__buttons--link' href='#contact'>
 							<button className='landing__buttons--button landing__buttons--contact'>
 								Contact Me
-							</button>
-						</a>
-						<a
-							href='/Ngonidzashe-Mugumwa-CV.pdf'
-							download
-							className='landing__buttons--link'>
-							<button className='landing__buttons--button landing__buttons--resume'>
-								My Resume
 							</button>
 						</a>
 					</div>

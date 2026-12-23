@@ -4,7 +4,6 @@ import {
 	IoLogoGithub,
 	IoLogoLinkedin,
 	IoMailUnreadOutline,
-	IoCallOutline,
 	IoLocationOutline,
 } from 'react-icons/io5'
 
@@ -46,18 +45,12 @@ const Footer = () => {
 			<div className='footer__information'>
 				<ul className='footer__addresses'>
 					<li className='footer__addresses--address'>
-						<IoCallOutline />
-						<h5>(+27) 67 025 6956</h5>
-					</li>
-					<li className='footer__addresses--address'>
 						<IoMailUnreadOutline />
 						<h5>ngoni.mugumwa@gmail.com</h5>
 					</li>
 					<li className='footer__addresses--address'>
 						<IoLocationOutline />
-						<h5>
-							Selcourt, Springs <span>Johannesburg, South Africa</span>
-						</h5>
+						<h5>Johannesburg, South Africa</h5>
 					</li>
 				</ul>
 				<nav className='footer__navigation'></nav>
